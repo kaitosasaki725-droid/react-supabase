@@ -2,21 +2,22 @@
     "compilerOptions": {
         "allowJs": false,
         "declaration": true,
-        "esModuleInterop": false,
+        "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
         "isolatedModules": true,
         "lib": ["dom", "esnext"],
-        "module": "esnext",
+        "module": "commonjs",
         "moduleResolution": "node",
         "noFallthroughCasesInSwitch": true,
         "noImplicitReturns": true,
         "noUnusedLocals": true,
         "noUnusedParameters": true,
         "outDir": "./dist/types",
+        "resolveJsonModule": true,
         "skipLibCheck": false,
         "strict": true,
         "target": "es5",
-        "types": ["node", "vite/client"]
+        "types": ["node", "jest", "vite/client"]
     },
     "include": ["src/**/*"],
     "watchOptions": {
